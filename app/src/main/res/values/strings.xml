@@ -1,0 +1,148 @@
+<resources>
+    <string name="app_name">Cinema Booking</string>
+
+    <!-- Auth -->
+    <string name="login_title">Đăng nhập</string>
+    <string name="login_subtitle">Đặt vé xem phim trực tuyến mọi lúc, mọi nơi</string>
+    <string name="register_title">Đăng ký</string>
+    <string name="register_subtitle">Tạo tài khoản để bắt đầu đặt vé</string>
+    <string name="hint_username">Tên đăng nhập</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="hint_confirm_password">Xác nhận mật khẩu</string>
+    <string name="hint_full_name">Họ và tên</string>
+    <string name="hint_phone">Số điện thoại</string>
+    <string name="hint_new_password">Mật khẩu mới (để trống nếu không đổi)</string>
+    <string name="btn_login">Đăng nhập</string>
+    <string name="btn_register">Đăng ký</string>
+    <string name="no_account">Chưa có tài khoản?</string>
+    <string name="has_account">Đã có tài khoản?</string>
+    <string name="register_now">Đăng ký ngay</string>
+    <string name="login_now">Đăng nhập</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="welcome_back">Xin chào,</string>
+
+    <!-- Home -->
+    <string name="search_hint">Tìm phim, rạp chiếu…</string>
+    <string name="section_hot">Phim đang hot</string>
+    <string name="section_now_showing">Đang chiếu</string>
+    <string name="section_coming_soon">Sắp chiếu</string>
+    <string name="book_ticket">Đặt vé</string>
+    <string name="watch_trailer">Xem trailer</string>
+    <string name="rating_format">%.1f</string>
+    <string name="duration_format">%d phút</string>
+    <string name="genre_format">%s</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Tất cả</string>
+    <string name="cat_action">Hành động</string>
+    <string name="cat_comedy">Hài hước</string>
+    <string name="cat_drama">Tâm lý</string>
+    <string name="cat_scifi">Khoa học</string>
+    <string name="cat_horror">Kinh dị</string>
+
+    <!-- Bottom nav -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_tickets">Vé của tôi</string>
+    <string name="nav_favorites">Yêu thích</string>
+    <string name="nav_profile">Tài khoản</string>
+
+    <!-- Tickets -->
+    <string name="my_tickets_title">Vé của tôi</string>
+    <string name="ticket_empty">Bạn chưa có vé nào.\nHãy đặt vé từ trang chủ!</string>
+    <string name="ticket_status_confirmed">Đã xác nhận</string>
+    <string name="ticket_seats">Ghế: %s</string>
+    <string name="ticket_showtime">Suất: %s</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Phim yêu thích</string>
+    <string name="favorites_empty">Chưa có phim yêu thích.\nNhấn ♥ trên phim để lưu!</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Tài khoản</string>
+    <string name="profile_edit">Chỉnh sửa hồ sơ</string>
+    <string name="profile_history">Lịch sử đặt vé</string>
+    <string name="profile_notifications">Thông báo</string>
+    <string name="profile_help">Trợ giúp</string>
+    <string name="profile_logout">Đăng xuất</string>
+    <string name="logout_confirm">Bạn có chắc muốn đăng xuất?</string>
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+    <string name="label_admin">ADMIN</string>
+    <string name="label_username">Tên đăng nhập: %s</string>
+
+    <!-- Edit Profile -->
+    <string name="edit_profile_title">Chỉnh sửa hồ sơ</string>
+    <string name="btn_save">Lưu thay đổi</string>
+    <string name="profile_updated">Hồ sơ đã được cập nhật!</string>
+    <string name="error_name_empty">Vui lòng nhập họ tên</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">Thông báo</string>
+    <string name="notifications_empty">Không có thông báo mới</string>
+
+    <!-- Help -->
+    <string name="help_title">Trợ giúp</string>
+    <string name="help_contact_title">Liên hệ hỗ trợ</string>
+    <string name="help_email">Email: support@cinema.vn</string>
+    <string name="help_hotline">Hotline: 1800 1234 (miễn phí)</string>
+    <string name="help_hours">Giờ làm việc: 8:00 – 22:00 hàng ngày</string>
+
+    <!-- Admin -->
+    <string name="admin_title">Quản trị</string>
+    <string name="admin_nav_dashboard">Tổng quan</string>
+    <string name="admin_nav_movies">Phim</string>
+    <string name="admin_nav_users">Người dùng</string>
+    <string name="admin_total_movies">Tổng số phim</string>
+    <string name="admin_total_users">Tổng người dùng</string>
+    <string name="admin_total_tickets">Vé đã bán</string>
+    <string name="admin_now_showing">Đang chiếu</string>
+    <string name="admin_coming_soon">Sắp chiếu</string>
+    <string name="admin_add_movie">Thêm phim mới</string>
+    <string name="admin_delete_confirm">Bạn có chắc muốn xóa phim này không?</string>
+    <string name="admin_delete_user_confirm">Bạn có chắc muốn xóa người dùng này không?</string>
+    <string name="admin_movie_added">Đã thêm phim thành công!</string>
+    <string name="admin_movie_deleted">Đã xóa phim!</string>
+    <string name="admin_user_deleted">Đã xóa người dùng!</string>
+    <string name="hint_movie_title">Tên phim</string>
+    <string name="hint_movie_genre">Thể loại (vd: Hành động)</string>
+    <string name="hint_movie_category">Danh mục (action/comedy/drama/scifi/horror)</string>
+    <string name="hint_movie_duration">Thời lượng (phút)</string>
+    <string name="hint_movie_rating">Điểm đánh giá (0-10)</string>
+    <string name="hint_movie_showtimes">Suất chiếu (vd: 09:00, 13:00, 17:00)</string>
+    <string name="label_coming_soon_movie">Phim sắp chiếu</string>
+    <string name="user_role_admin">Quản trị viên</string>
+    <string name="user_role_user">Người dùng</string>
+    <string name="cannot_delete_self">Không thể xóa tài khoản đang đăng nhập</string>
+
+    <!-- Messages -->
+    <string name="error_empty_fields">Vui lòng điền đầy đủ thông tin</string>
+    <string name="error_invalid_email">Email không hợp lệ</string>
+    <string name="error_invalid_username">Tên đăng nhập 3–20 ký tự, chỉ chữ/số/gạch dưới</string>
+    <string name="error_password_short">Mật khẩu tối thiểu 6 ký tự</string>
+    <string name="error_password_mismatch">Mật khẩu xác nhận không khớp</string>
+    <string name="error_login_failed">Tên đăng nhập hoặc mật khẩu không đúng</string>
+    <string name="error_username_exists">Tên đăng nhập đã tồn tại</string>
+    <string name="error_email_exists">Email đã được đăng ký</string>
+    <string name="register_success">Đăng ký thành công!</string>
+    <string name="login_success">Đăng nhập thành công!</string>
+    <string name="booking_success">Đã thêm vé: %s</string>
+    <string name="added_favorite">Đã thêm vào yêu thích</string>
+    <string name="removed_favorite">Đã xóa khỏi yêu thích</string>
+    <string name="forgot_password_msg">Liên hệ admin để đặt lại mật khẩu</string>
+
+    <!-- Movie detail dialog -->
+    <string name="movie_detail_title">Chi tiết phim</string>
+    <string name="select_showtime">Chọn suất chiếu</string>
+    <string name="select_seats">Chọn ghế (ví dụ: A5, A6)</string>
+    <string name="select_seats_map">Chọn ghế trên sơ đồ (tối đa 6 ghế)</string>
+    <string name="seat_screen">MÀN HÌNH</string>
+    <string name="seat_available">Trống</string>
+    <string name="seat_selected">Đã chọn</string>
+    <string name="seat_occupied">Đã đặt</string>
+    <string name="seat_none_selected">Chưa chọn ghế — nhấn vào ô A1, B2… (ghế trắng)</string>
+    <string name="seat_selected_format">Ghế đã chọn: %s</string>
+    <string name="error_no_seat_selected">Vui lòng chọn ít nhất 1 ghế</string>
+    <string name="confirm_booking">Xác nhận đặt vé</string>
+    <string name="cancel">Hủy</string>
+</resources>
